@@ -1,0 +1,29 @@
+---
+layout: default
+title : 主页（另一版式）
+navbar_title: 主页（另一版式）
+permalink: /index_layout2/
+---
+{% include widgets/profile_card.html %}
+
+{% if site.data.display.homepage.show_experience %}
+    {% include widgets/experience_card.html %}
+{% endif %}
+
+{% if site.data.display.homepage.show_news %}
+    {% assign count_news = site.news | size %}
+    {% if count_news > 0 %}
+        {% include widgets/news_card.html limit=site.data.display.homepage.num_news %}
+    {% endif %}
+{% endif %}
+
+{% if site.data.display.homepage.show_selected_publications %}
+    {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
+    {%
+        include widgets/publication_card.html
+        publications=pubs
+        title='<i class="fas fa-star"></i> 精选论文'
+    %}
+{% endif %}
+
+{% include widgets/recent_posts_card.html limit=4 %}

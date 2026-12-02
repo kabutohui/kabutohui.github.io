@@ -1,0 +1,8 @@
+# 论文作者列表的渲染规则：bold 加粗自己，url 给合作者加链接
+# 你自己的名字（在 publication 的 authors 里出现的写法）
+"Q Hui":
+  bold: true
+
+# 下面是合作者，需要给某位加主页链接时按同样格式补充即可
+# "F Zhao":
+#   url: https://example.com

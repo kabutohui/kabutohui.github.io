@@ -1,0 +1,10 @@
+pages:
+# NOTE: `name` 字段需要和页面 front matter 里的 `navbar_title` 保持一致，导航高亮才对。
+- name: 主页
+  url: /
+- name: 论文
+  url: /publications
+- name: 博客
+  url: /blog
+- name: 展示
+  url: /showcase

@@ -1,0 +1,27 @@
+# Site settings
+title: Kabuto_hui 的小屋
+baseurl: "" # 用户名.github.io 仓库为根站点，保持为空
+
+# Build settings
+markdown: kramdown
+permalink: /:year/:month/:day/:title/   # 沿用原博客的文章地址格式，保证旧链接可用
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: blog_post
+      author: Kabuto_hui
+
+# 时区
+timezone: Asia/Shanghai
+
+# 不需要逐条生成页面的集合，只作为数据供模板遍历
+collections:
+  publications:
+    output: false
+  news:
+    output: false
+  showcase:
+    output: false

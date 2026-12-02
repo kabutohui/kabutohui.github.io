@@ -1,0 +1,9 @@
+homepage:
+  show_experience: true            # 教育 / 经历 / 荣誉，profile.yml 没填则自动隐藏
+  show_news: true                  # 动态新闻，内容在 _news/
+  show_selected_publications: true # 首页精选论文，_publications 里 selected: true 的条目
+  num_news: 5
+
+footer_text: >-
+  © 2018-2026 Kabuto_hui ·
+  <a href="https://github.com/luost26/academic-homepage" target="_blank"><i class="fas fa-pencil-ruler"></i> academic-homepage</a>

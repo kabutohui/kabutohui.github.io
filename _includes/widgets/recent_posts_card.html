@@ -1,0 +1,27 @@
+{% assign posts = site.posts | sort: "date" | reverse %}
+<div class="my-3 p-0 bg-white shadow-sm rounded-xl">
+    <h6 class="border-bottom border-gray p-3 mb-0">
+        <i class="fas fa-book-open"></i> 最新文章
+        <a href="{{ '/blog' | relative_url }}">(全部 <i class="fas fa-angle-double-right"></i>)</a>
+    </h6>
+    {% for item in posts limit: include.limit %}
+    <div class="p-3 {% unless forloop.last %}border-bottom border-gray{% endunless %}">
+        <div class="d-flex">
+            <div class="mr-2">
+                <a href="{{ item.url | relative_url }}" class="text-dark text-decoration-none">
+                    <strong>{{ item.title }}</strong>
+                </a>
+            </div>
+            <div class="ml-auto text-muted small no-break">
+                <i>{{ item.date | date: "%Y-%m-%d" }}</i>
+            </div>
+        </div>
+        <div class="text-muted small mt-1">
+            {{ item.content | strip_html | strip_newlines | truncate: 110 }}
+        </div>
+    </div>
+    {% endfor %}
+    <h6 class="d-block p-3 mt-0 text-right">
+        <a href="{{ '/blog' | relative_url }}">查看全部文章 <i class="fas fa-angle-double-right"></i></a>
+    </h6>
+</div>

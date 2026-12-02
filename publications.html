@@ -1,0 +1,45 @@
+---
+layout: default
+title : 论文
+navbar_title: 论文
+permalink: /publications/
+body_attr: >-
+  data-spy="scroll" data-target="#navbar-year" data-offset="100"
+---
+
+{% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by_exp: "item", "item.date | date: '%Y'" %}
+
+<div class="row">
+    <div class="col-12 col-lg-10">
+        <div class="pt-4 pb-1 text-muted small">
+            论文列表来自
+            <a href="https://scholar.google.com/citations?user=II-Svc0AAAAJ&hl=zh-CN" target="_blank">Google Scholar</a>，
+            引用数抓取于 2026-12-02。
+            <br/>
+            按 Google Scholar 统计：总被引 150 次，h-index 5，i10-index 2，研究兴趣为计算机视觉。
+        </div>
+
+        {% for year in pubs_by_year %}
+        {% assign num_papers = year.items | size %}
+        <h2 class="pt-4" id="year-{{ year.name }}">{{ year.name }} <small class="text-muted small">（{{ num_papers }} 篇）</small></h2>
+        <div class="my-0 p-0 bg-white shadow-sm rounded-xl">
+            {% for item in year.items %}
+                {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
+            {% endfor %}
+        </div>
+        {% endfor %}
+
+        {% if pubs_by_year.size == 0 %}
+        <div class="mt-4 p-4 bg-white shadow-sm rounded-xl text-muted">还没有论文条目。</div>
+        {% endif %}
+    </div>
+
+    <div class="col-2 d-none d-lg-block">
+        <div id="navbar-year" class="nav nav-pills flex-column sticky-top" style="top: 80px">
+            {% for year in pubs_by_year %}
+            <a class="nav-link d-block" href="#year-{{ year.name }}">{{ year.name }}</a>
+            {% endfor %}
+        </div>
+    </div>
+
+</div>

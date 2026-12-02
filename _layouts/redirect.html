@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>跳转中 - {{ site.data.profile.navbar_name }}</title>
+    <link rel="canonical" href="{{ page.redirect_to | relative_url }}">
+    <meta http-equiv="refresh" content="0; url={{ page.redirect_to | relative_url }}">
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/favicon.svg' | relative_url }}">
+    <style>
+        body {
+            font-family: "Lato", "PingFang SC", "Microsoft YaHei", sans-serif;
+            display: flex; align-items: center; justify-content: center;
+            min-height: 100vh; margin: 0; background: #f8f9fa; color: #2d3436;
+        }
+        a { color: #0984e3; }
+    </style>
+</head>
+<body>
+    <p>页面已迁移，正在跳转到 <a href="{{ page.redirect_to | relative_url }}">{{ page.redirect_to }}</a> …</p>
+</body>
+</html>
