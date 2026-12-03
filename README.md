@@ -37,15 +37,21 @@ showcase.html            展示页
 | 博客 | `/blog/` | 按年份分组列出全部文章 |
 | 展示 | `/showcase/` | Masonry 瀑布流卡片 |
 
-首页各模块的显示开关在 `_data/display.yml`：
+首页各模块的显示开关与条数都在 `_data/display.yml`：
 
 ```yaml
 homepage:
   show_experience: true
   show_news: true
   show_selected_publications: true
-  num_news: 5
+  num_news: 5                      # News 最多几条
+  num_selected_publications: 5     # 精选论文最多几条
+  num_recent_posts: 4              # 最新文章最多几条
 ```
+
+三个 `num_*` 都只是「最多显示几条」：条目不足时有多少显示多少。
+精选论文按 `selected: true` 过滤后按日期倒序取前 N 篇，所以标了 7 篇也只显示最新的 5 篇，
+其余仍在 `/publications/` 页可按年份看到。想换显示数量只改这里，不用动模板。
 
 ## 内容维护
 

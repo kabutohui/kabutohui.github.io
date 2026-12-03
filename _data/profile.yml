@@ -3,8 +3,8 @@ secondary_name: ""
 navbar_name: "Kabuto_hui 的小屋"
 
 positions:
-- name: 西安电子科技大学
-- name: Xidian University
+- name: 多模态算法工程师
+- name: UnicomAI
 
 email: "kabuto_hui@163.com"
 gscholar: II-Svc0AAAAJ      # Google Scholar 用户 ID
@@ -12,9 +12,9 @@ github: kabutohui
 
 # 额外社交链接（模板原生只支持固定几个，这里自定义）
 custom_links:
-- name: 知乎
-  icon: "fas fa-comments"
-  url: "https://www.zhihu.com/people/hui-mr/activities"
+# - name: 知乎
+#   icon: "fas fa-comments"
+#   url: "https://www.zhihu.com/people/hui-mr/activities"
 - name: CSDN
   icon: "fas fa-blog"
   url: "https://blog.csdn.net/kabuto_hui"
@@ -22,16 +22,18 @@ custom_links:
 short_bio_text_justify: true
 short_bio: >-
   <p>
-    你好，我是 Kabuto_hui，目前在西安电子科技大学，研究方向是计算机视觉
-    （多模态学习、扩散模型加速、视觉推理）。
+    你好，我是 Kabuto_hui，一名专注于计算机视觉与多模态人工智能的算法工程师。
+    毕业于西安电子科技大学，目前就职于中国联通数据科学与人工智能研究院（UnicomAI）。
+    主要研究方向包括多模态大模型、扩散模型及其推理加速，持续关注大模型技术的发展与工程落地。
   </p>
   <p>
-    “学习是为了完善人生。追求卓越，成功就会出其不意的找上门！”——这句话一直挂在我主页的最上面，
-    也算是这些年读书、写代码、做事的一点自我提醒。
+    我一直相信，学习不仅是获取知识，更是不断完善自己的过程。
+    “学习是为了完善人生。追求卓越，成功就会出其不意地找上门！”
+    这句话始终挂在我的主页，也提醒着自己保持好奇、持续思考、认真做事。
   </p>
   <p>
-    对读书这件事，我更愿意把它当成一种“有所得”的生活态度：投入时间去读，再把过程中的思考写下来，
-    这本书才算真正读过，否则只能算“翻过了”。博客里那些读书笔记就是这么攒出来的，欢迎随便翻翻。
+    这个博客记录了我在算法研究、工程实践、技术探索以及读书过程中的一些思考。
+    希望通过持续的记录与分享，把学到的知识沉淀下来，也期待与更多志同道合的人交流碰撞。
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg
@@ -43,16 +45,19 @@ portrait_url: /assets/images/photos/portrait.jpg
 
 education:
 - name: 西安电子科技大学
-  position: 博士研究生 / 硕士研究生    # 改成你的实际身份
-  date: 20XX 年 - 至今
-# - name: 某某大学
-#   position: 工学学士
-#   date: 20XX 年 - 20XX 年
+  position: 硕士研究生    # 改成你的实际身份
+  date: 2017 年 - 2020 年 
+- name: 南京工业大学
+  position: 工学学士
+  date: 2013 年 - 2017 年
 
-# experience:
-# - name: 某某实验室 / 公司
-#   position: 研究实习 / 算法工程师
-#   date: 20XX 年 - 20XX 年
+experience:
+- name: 中国联通数据科学与人工智能研究院（UnicomAI）
+  position: 多模态算法工程师
+  date: 2024 年 - 至今
+- name: 浙江大华技术股份有限公司
+  position: 高级算法工程师
+  date: 2020 年 - 2024 年
 
 # awards:
 # - name: 奖项名称

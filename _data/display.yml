@@ -2,7 +2,9 @@ homepage:
   show_experience: true            # 教育 / 经历 / 荣誉，profile.yml 没填则自动隐藏
   show_news: true                  # 动态新闻，内容在 _news/
   show_selected_publications: true # 首页精选论文，_publications 里 selected: true 的条目
-  num_news: 5
+  num_news: 5                      # 首页 News 最多显示几条
+  num_selected_publications: 5     # 首页精选论文最多显示几条（selected 条目多于它时按日期取最新）
+  num_recent_posts: 4              # 首页「最新文章」最多显示几条
 
 footer_text: >-
   © 2018-2026 Kabuto_hui ·

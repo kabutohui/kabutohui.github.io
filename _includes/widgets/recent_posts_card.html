@@ -1,10 +1,14 @@
 {% assign posts = site.posts | sort: "date" | reverse %}
+{%- comment -%}
+  显示条数：优先用 include.limit；未传时取 display.yml 的 num_recent_posts。
+{%- endcomment -%}
+{% assign post_limit = include.limit | default: site.data.display.homepage.num_recent_posts %}
 <div class="my-3 p-0 bg-white shadow-sm rounded-xl">
     <h6 class="border-bottom border-gray p-3 mb-0">
         <i class="fas fa-book-open"></i> 最新文章
         <a href="{{ '/blog' | relative_url }}">(全部 <i class="fas fa-angle-double-right"></i>)</a>
     </h6>
-    {% for item in posts limit: include.limit %}
+    {% for item in posts limit: post_limit %}
     <div class="p-3 {% unless forloop.last %}border-bottom border-gray{% endunless %}">
         <div class="d-flex">
             <div class="mr-2">

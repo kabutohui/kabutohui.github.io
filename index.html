@@ -28,10 +28,11 @@ navbar_title: 主页
         {%
         include widgets/publication_card.html
         publications=pubs
+        limit=site.data.display.homepage.num_selected_publications
         title='<i class="fas fa-star"></i> 精选论文'
         %}
         {% endif %}
 
-        {% include widgets/recent_posts_card.html limit=4 %}
+        {% include widgets/recent_posts_card.html limit=site.data.display.homepage.num_recent_posts %}
     </div>
 </div>
