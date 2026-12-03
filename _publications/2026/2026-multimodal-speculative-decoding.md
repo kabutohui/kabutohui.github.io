@@ -5,8 +5,9 @@ selected:       true
 pub:            "arXiv preprint arXiv:2608.20743"
 pub_last:       ' <span class="badge badge-pill badge-light" title="Google Scholar 引用数，2026-12-02 抓取">被引 1</span>'
 pub_date:       "2026"
-abstract: >-
-  在这里填写一篇简短介绍（一两句话即可，不建议放完整摘要）。支持 $\LaTeX$。
+cover:          /assets/images/covers/pub-mm-specdec.jpg
+cover_link:     https://arxiv.org/abs/2608.20743
+abstract:       "综述并实证诊断基于扩散并行草稿的多模态投机解码，梳理方法演进与现存瓶颈。"
 authors:
   - Y Li
   - H Gao
@@ -19,7 +20,6 @@ authors:
   - S Zhao
   - X Guo
   - X Su
-# links:
-#   Paper: https://example.com
-#   Code: https://github.com/example/repo
+links:
+  arXiv: https://arxiv.org/abs/2608.20743
 ---

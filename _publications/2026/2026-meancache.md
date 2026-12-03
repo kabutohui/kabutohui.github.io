@@ -5,8 +5,9 @@ selected:       true
 pub:            "International Conference on Learning Representations (ICLR), 60466-60485"
 pub_last:       ' <span class="badge badge-pill badge-light" title="Google Scholar 引用数，2026-12-02 抓取">被引 6</span>'
 pub_date:       "2026"
-abstract: >-
-  在这里填写一篇简短介绍（一两句话即可，不建议放完整摘要）。支持 $\LaTeX$。
+cover:          /assets/images/covers/pub-meancache.jpg
+cover_link:     https://arxiv.org/abs/2601.19961
+abstract:       "把 Flow Matching 推理加速从瞬时速度推广到平均速度，用缓存换取更少的采样步数。"
 authors:
   - H Gao
   - P Chen
@@ -18,7 +19,6 @@ authors:
   - C Tan
   - S Zhao
   - Z Liu
-# links:
-#   Paper: https://example.com
-#   Code: https://github.com/example/repo
+links:
+  arXiv: https://arxiv.org/abs/2601.19961
 ---

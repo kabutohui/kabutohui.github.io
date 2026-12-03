@@ -5,8 +5,9 @@ selected:       true
 pub:            "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
 pub_last:       ' <span class="badge badge-pill badge-light" title="Google Scholar 引用数，2026-12-02 抓取">被引 4</span>'
 pub_date:       "2026"
-abstract: >-
-  在这里填写一篇简短介绍（一两句话即可，不建议放完整摘要）。支持 $\LaTeX$。
+cover:          /assets/images/covers/pub-palmr.jpg
+cover_link:     https://arxiv.org/abs/2603.06652
+abstract:       "通过对齐多模态推理过程而非仅对齐结果，提升视觉推理的可信度。"
 authors:
   - Y Li
   - C Yan
@@ -17,7 +18,7 @@ authors:
   - H Gao
   - J Zhang
   - K Wang
-# links:
-#   Paper: https://example.com
-#   Code: https://github.com/example/repo
+links:
+  Paper: https://doi.org/10.1109/cvprf71909.2026.00587
+  arXiv: https://arxiv.org/abs/2603.06652
 ---

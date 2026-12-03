@@ -5,8 +5,9 @@ selected:       true
 pub:            "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 40(32), 26974-26982"
 pub_last:       ' <span class="badge badge-pill badge-light" title="Google Scholar 引用数，2026-12-02 抓取">被引 8</span>'
 pub_date:       "2026"
-abstract: >-
-  在这里填写一篇简短介绍（一两句话即可，不建议放完整摘要）。支持 $\LaTeX$。
+cover:          /assets/images/covers/pub-himo-clip.jpg
+cover_link:     https://arxiv.org/abs/2511.06653
+abstract:       "提出语义层级与单调性建模，改进 CLIP 在图文对齐中的细粒度区分能力。"
 authors:
   - R Wu
   - P Chen
@@ -17,7 +18,7 @@ authors:
   - T Lu
   - Z Liu
   - F Zhao
-# links:
-#   Paper: https://example.com
-#   Code: https://github.com/example/repo
+links:
+  Paper: https://doi.org/10.1609/aaai.v40i32.39910
+  arXiv: https://arxiv.org/abs/2511.06653
 ---

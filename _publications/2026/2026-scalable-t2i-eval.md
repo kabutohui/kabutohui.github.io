@@ -4,9 +4,9 @@ date:           2026-08-30 00:01:00 +0800
 selected:       true
 pub:            "arXiv preprint arXiv:2608.24112"
 pub_date:       "2026"
-
-abstract: >-
-  在这里填写一篇简短介绍（一两句话即可，不建议放完整摘要）。支持 $\LaTeX$。
+cover:          /assets/images/covers/pub-t2i-eval.jpg
+cover_link:     https://arxiv.org/abs/2608.24112
+abstract:       "以问题为中心构建可扩展的文生图评测体系，兼顾排序可靠性、细粒度诊断与成本控制。"
 authors:
   - S Zhao
   - F Zhao
@@ -18,7 +18,6 @@ authors:
   - F Shi
   - C Tan
   - B Yang
-# links:
-#   Paper: https://example.com
-#   Code: https://github.com/example/repo
+links:
+  arXiv: https://arxiv.org/abs/2608.24112
 ---

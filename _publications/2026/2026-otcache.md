@@ -4,9 +4,9 @@ date:           2026-09-29 00:01:00 +0800
 selected:       true
 pub:            "European Conference on Computer Vision (ECCV), 315-332"
 pub_date:       "2026"
-
-abstract: >-
-  在这里填写一篇简短介绍（一两句话即可，不建议放完整摘要）。支持 $\LaTeX$。
+cover:          /assets/images/covers/pub-otcache.jpg
+cover_link:     https://arxiv.org/abs/2606.31026
+abstract:       "用最优传输度量特征几何差异来决定缓存复用，减少扩散模型冗余计算。"
 authors:
   - H Gao
   - F Zhao
@@ -18,7 +18,7 @@ authors:
   - T Lu
   - Y You
   - K Wang
-# links:
-#   Paper: https://example.com
-#   Code: https://github.com/example/repo
+links:
+  Paper: https://doi.org/10.1007/978-3-032-37467-7_18
+  arXiv: https://arxiv.org/abs/2606.31026
 ---

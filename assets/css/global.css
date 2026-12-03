@@ -90,6 +90,47 @@ div.lazy {
     font-size: 100%;
 }
 
+/* 论文主图：固定 3:2 比例，避免不同论文图片高矮不齐 */
+.pub-cover {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    background-color: #f1f3f5;
+}
+
+/* 论文链接：从灰色 [xxx] 改为带图标的按钮式徽章 */
+.pub-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.pub-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.12rem 0.5rem;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    color: #1c5f9e;
+    background-color: #eef4fb;
+    border: 1px solid #d3e3f5;
+    border-radius: 0.35rem;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.pub-link:hover {
+    color: #0b3f70;
+    background-color: #dceaf9;
+    border-color: #a9c9ea;
+    text-decoration: none;
+}
+
+.pub-link i {
+    font-size: 0.9em;
+}
+
 .email-text {
     font-family: Source Code Pro, monospace;
 }
